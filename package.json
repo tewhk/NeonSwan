@@ -1,11 +1,11 @@
 {
   "name": "neon-swan-studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Browser-local articulated pixel-art equipment fitting and animation export",
   "main": "index.js",
   "scripts": {
     "build": "esbuild src/app.js --bundle --format=esm --outfile=dist/studio.js",
-    "test": "node --check src/app.js && node --check src/rig.js && node --check src/layers.js"
+    "test": "node --check src/app.js && node --check src/rig.js && node --check src/layers.js && node --check src/autofit.js"
   },
   "keywords": [],
   "author": "",
